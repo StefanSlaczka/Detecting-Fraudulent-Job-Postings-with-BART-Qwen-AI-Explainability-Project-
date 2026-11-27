@@ -1,2 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
 model/
-model/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+checkpoints/
+.DS_Store
