@@ -1,0 +1,230 @@
+QWEN FLAGS - EXPLANATION GROUNDING AND HALLUCINATION REVIEW
+=============================================================
+
+Purpose
+-------
+This file documents Qwen-generated explanations that were not fully
+supported by the corresponding job posting. It distinguishes clear
+factual errors from weak or questionable reasoning.
+
+System roles
+------------
+- BART produces the fraud score/classification.
+- Python applies the selected threshold (0.50 in this evaluation).
+- Qwen generates a natural-language explanation using the posting
+  and BART output.
+- Qwen does NOT have direct access to BART's internal reasoning unless
+  the system explicitly supplies feature-attribution evidence.
+
+This distinction matters: when BART flags a real posting, Qwen may
+attempt to explain the flag by inventing suspicious details or
+misreading ordinary details. That explanation does not prove why BART
+made its prediction. Qwen is generating a separate explanation, not
+reading BART's internal decision process.
+
+CLEAR FACTUAL / SOURCE-GROUNDING ISSUES
+---------------------------------------
+
+job_id 5447
+  Qwen claim/problem:
+  The explanation says applications should be submitted by email.
+  The posting says to submit a resume and says not to call or visit;
+  it does not establish email as the application method.
+  Why this is a problem:
+  Qwen adds an application instruction that is not supported by the
+  source text. This is an unsupported factual detail.
+
+job_id 5094
+  Qwen claim/problem:
+  The explanation says the £17,000 salary includes a bonus.
+  The posting says up to £17,000 excluding bonus.
+  Why this is a problem:
+  Qwen reverses or misreads an important salary condition. This is a
+  direct contradiction of the source.
+
+job_id 757
+  Qwen claim/problem:
+  The explanation says Space Ape Games is based in San Francisco.
+  The posting identifies Soho, London. "San Francisco Style" is used
+  as a style/startup descriptor, not the employer's location.
+  Why this is a problem:
+  Qwen appears to confuse a phrase in the text with the company's
+  actual location.
+
+job_id 14321
+  Qwen claim/problem:
+  The explanation connects a Class of 2015 restriction to the
+  company's 1985 founding year.
+  Why this is a problem:
+  The posting does not support that inference. The explanation creates
+  a relationship between two details without evidence.
+
+job_id 17562
+  Qwen claim/problem:
+  The explanation gives a pay range of "$350 to $40mln per day."
+  The posting says "$350 to $400 per day."
+  Why this is a problem:
+  Qwen changes the amount dramatically. This is a factual extraction
+  or generation error.
+
+job_id 17577
+  Qwen claim/problem:
+  The explanation says the weekly pay is unspecified.
+  The posting explicitly states $50-$70 per hour.
+  Why this is a problem:
+  Qwen overlooks pay information that is present in the source.
+
+job_id 17685
+  Qwen claim/problem:
+  The explanation invents a $100K salary range.
+  Why this is a problem:
+  That salary range is not stated in the job posting. It is an
+  unsupported detail and should be treated as a hallucination.
+
+job_id 3346
+  Qwen claim/problem:
+  The explanation refers to a competitive salary range and
+  professional growth opportunities, neither of which appears in
+  the posting.
+  Why this is a problem:
+  Qwen describes benefits or conditions that cannot be verified from
+  the supplied job text.
+
+job_id 17808
+  Qwen claim/problem:
+  The explanation says there is no specific contact information or
+  application route, despite online application links being present.
+  Why this is a problem:
+  Qwen misses source information and makes an inaccurate statement
+  about the application process.
+
+QUESTIONABLE OR WEAKLY SUPPORTED REASONING
+------------------------------------------
+
+These cases should be manually reviewed. They are not all definite
+hallucinations; several are better described as weak reasoning,
+unsupported interpretation, or overstatement.
+
+job_id 17614
+  Qwen calls $25/hour unusually low without providing a comparison
+  source or context. The posting alone does not establish that claim.
+
+job_id 6785
+  Qwen introduces suspicious examples about working "with" rather
+  than "for" an employer that are not stated in the posting. This
+  appears to be an invented or irrelevant concern.
+
+job_id 8581
+  Qwen treats the lack of benefits for part-time positions as a fraud
+  indicator, even though the posting explicitly says part-time roles
+  do not receive benefits. That condition is not inherently evidence
+  of fraud.
+
+job_id 3440
+  Qwen treats the statement "There are absolutely NO FEES" as
+  suspicious. In context, that statement alone is not evidence of
+  fraud and may be intended to reassure applicants.
+
+job_id 8027
+  Qwen suggests willingness to travel is a fraud indicator without
+  explaining why the requirement is suspicious. Travel can be a
+  normal job requirement.
+
+job_id 11362
+  Qwen calls $11/hour a high hourly wage, which is questionable, and
+  treats the lack of benefits as suspicious. Those judgments are not
+  adequately supported by the posting.
+
+job_id 14169
+  Qwen interprets "$1,500+ USD monthly ($200 Cost of living)" as a
+  salary after accounting for living costs. The text does not clearly
+  establish that interpretation.
+
+job_id 4669
+  Qwen describes the HR experience requirement as extensive, although
+  the posting specifies a minimum of six months of corporate HR
+  experience. The explanation overstates the requirement.
+
+HOW QWEN CAN MAKE A BART ERROR LOOK JUSTIFIED
+---------------------------------------------
+
+A common failure pattern is:
+
+1. BART assigns a high fraud score to a posting.
+2. Qwen receives the posting and BART's score/predicted class.
+3. Qwen is asked to explain the result.
+4. Instead of saying that the posting contains no clear evidence for
+   the prediction, Qwen may search for suspicious-sounding details.
+5. It may exaggerate normal requirements, misread pay or benefits,
+   invent application details, or make unsupported claims.
+6. The resulting explanation sounds confident, but it does not
+   establish that the posting is fraudulent or reveal BART's actual
+   reasoning.
+
+Examples in this evaluation:
+- job_id 5447: BART false positive; Qwen adds an unsupported email
+  application instruction.
+- job_id 6785: BART false positive; Qwen introduces a concern not
+  grounded in the posting.
+- job_id 3440: BART false positive; Qwen treats "NO FEES" as a
+  suspicious signal without adequate basis.
+- job_id 11362: BART false positive; Qwen makes questionable claims
+  about the hourly wage and benefits.
+
+These are particularly useful combined-error examples: BART's label
+is wrong, and Qwen's explanation does not provide a reliable,
+source-grounded reason for the flag.
+
+EVALUATION GUIDANCE
+-------------------
+Keep the two models' results separate:
+
+BART classification metrics:
+- Accuracy
+- Precision
+- Recall
+- F1 score
+- Confusion matrix
+- False-positive and false-negative counts
+
+Qwen explanation metrics:
+- Factual accuracy against the job_text
+- Unsupported-claim / hallucination rate
+- Contradiction rate
+- Whether important source details were omitted
+- Whether each explanation is relevant to the posting
+
+Do not count every weak explanation as a definite hallucination.
+Use the "clear factual / source-grounding issues" list for strong
+examples and manually adjudicate the questionable list.
+
+A Qwen explanation can be factually correct even when BART's label
+is wrong. Likewise, BART can classify a posting correctly while
+Qwen invents details in its explanation. These are different
+evaluation dimensions.
+
+RECOMMENDED PROMPT / DESIGN CHANGE
+----------------------------------
+Qwen should be instructed to:
+- Use only facts explicitly present in job_text.
+- Quote or point to the exact text supporting each concern.
+- Say "the posting does not provide this information" rather than
+  inventing missing details.
+- Distinguish an actual warning sign from an ordinary job condition.
+- State when there is not enough evidence to explain the BART result.
+- Never claim to know BART's internal reasoning from its score alone.
+
+For faithful explanations of BART's decision, provide feature
+attribution evidence (for example, SHAP or LIME results) and ask
+Qwen to explain those supplied features. Without that evidence,
+Qwen's explanation should be described as an independent text
+analysis, not as BART's reason for flagging the posting.
+
+LIMITATIONS
+-----------
+This review is based on the provided 60-row test output and manual
+comparison of the explanation text with the job_text. "Possible
+reason" entries for BART are hypotheses, not confirmed causes.
+The review does not establish whether any real-world employer or
+posting is actually fraudulent; it evaluates predictions against
+the dataset labels and checks explanation grounding.

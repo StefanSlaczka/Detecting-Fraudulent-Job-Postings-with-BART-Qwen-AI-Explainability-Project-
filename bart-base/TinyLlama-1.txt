@@ -1,0 +1,96 @@
+TinyLlama/TinyLlama-1.1B-Chat-v1.0
+
+
+"Customer Service Rep  Experienced, reliable team members are needed for our Data Entry Clerk / Administrative Assistant needed! We are currently searching for candidates with previous experience and/or motivated quick learners. These positions require a friendly phone personality, great attention to detail and the ability to work quickly and efficiently. This is a customer contact position that requires patience, a great phone demeanor, excellent verbal and written communications, and reliable work attendance.Key Aspects of Position:Provide extraordinary service to our customers at all times.Work as part of a Customer Service team.Other duties as assigned. 6 months to a year experience working in a fast pace, back to back call handling in a call center environment.High comfort level with computer-based work. Google applications knowledge and Netsuite or similar CRM/Ticketing software a plus.Must be able to multitask between various web applications.Passionate about providing stellar service to customers.The ability to be as friendly and helpful at the end of an 8-hour shift as in the beginning of the shift.Ability to work at a fast pace while maintaining accuracy.Great attention to detail, and a high sense of urgency.Excellent written and verbal communication skills.Ability to work various shifts during a 24 hour period, as schedules may vary from week to week. : Solid record of good attendance at prior employer's references.All applications must be received online. No walk-ins or phone calls accepted. Due to the volume of applicants, we are unable to accept phone or email  inquiries on application status. Applicants must follow these requirements in order to be considered. Health, Dental, Life and AD&amp;D Insurance, Employee Wellness and 401k #URL_c801649eeb4007728c8f41b2d6629d92c2295ff77e1f2d401d7696ce3569db63# Time Off and Holidays with Generous Company Discounts",
+
+BART says: fraudulent (fraud probablity = 0.978)
+
+----- Explanation -----
+Based on the given job posting, the classifier might have assigned a high fraud probability due to the following factors:
+
+1. Unrealistic salary: The job posting states that the customer service rep needs "experienced, reliable team members" who can work quickly and efficiently. However, the minimum wage in California is $15 per hour, which would make the job posting unattractive to potential employees.
+
+2. Vague requirements: The job posting does not specify any specific qualifications or skills required for the customer service rep role. This makes it difficult for the classifier to determine whether the job posting is realistic or not.
+
+3. Requests for personal data: The job posting asks for "great attention to detail," but it also mentions that the candidate should be able to work at a fast pace while maintaining accuracy. Personal information such as social security number, address, and phone number could be used by fraudsters to gain access to sensitive information.
+
+4. Urgency: The job posting mentions that the position requires a friendly phone personality, excellent verbal and written communications, and reliable work attendance. However, the classifier might have assumed that the job posting was urgent because it mentions that the position requires a certain amount of work within a short time frame.
+
+Overall, the classifier might have given a high fraud probability due to the lack of realism
+
+
+"Administrative Assistant  Administrative AssistantEssential Job Responsibilities:Answering and routing telephone calls to appropriate peopleScheduling appointmentsMaintain paper and electronic filing systems for records and messagesLimited courier responsibilitiesPerform any additional duties as assigned or requestedRequired Qualifications:At least two years of experience and knowledge to perform essential job functions assignedAble to work in a fast-pace environment and be able to multi-taskExcellent communication skills and computer knowledge (QuickBooks a plus)Well organized, highly dependable, and efficientMust have problem solving skills and be detailed orientedMaintain respect at all times for confidential informationStarting pay $25/HrBenefits:401K Plan with company matchingMedical, Dental, Vision coverageVacation PayDisability insuranceLong-term care insuranceGrowth Opportunities",
+
+BART says: fraudulent (fraud probablity = 0.985)
+
+----- Explanation -----
+Based on the given text, the classifier may have assigned a high fraud probability due to the following reasons:
+
+1. Limited courier responsibilities: The job posting mentions limited courier responsibilities, which is an unusual requirement for an administrative assistant position. This could indicate that the role requires more physical labor than expected.
+
+2. Unrealistic salary: The job posting states that the administrative assistant earns $25 per hour, but this seems too low for a professional administrative assistant position. A higher salary would suggest that the job is not well-paying enough to attract qualified candidates.
+
+3. Requests for personal data: The job posting asks for personal information such as "address," "email address," and "phone number." This request for sensitive information suggests that the employer is trying to gather more information about the candidate than necessary.
+
+4. Urgent requests: The job posting also requests for "urgent" tasks such as "answering and routing telephone calls to appropriate people," which implies that the job is critical and time-sensitive.
+
+Overall, the classifier may have identified these factors as red flags indicating that the job posting is not suitable for a fraudulent actor.
+
+
+"Warehouse Staff @ PGI, a Food Production Company PGI is a fast growing organic herb/spice/botanicals importing and production company that utilizes extensive food safety, handling and management practices to insure a quality product.  November, 2014Pure Ground Ingredients (PGI)in Carson CityPGI is a fast growing organic herb/spice/botanicals importing and production company that utilizes extensive food safety, handling and management practices to insure a quality product. We currently have a number of open positions in our shipping, warehouse and production operations.Multiple Warehouse staff positions- Shipping staff- Production staff (milling, sifting, blending)All applicants must submit to drug and background screening.Company is an Equal Opportunity Employer. Requirements for applicants- Submit resume (please don't call/visit).- Specify which position you are applying for.- Include a brief statement indicating your background match to our requirements.",
+
+BART says: fraudulent (fraud probablity = 0.959)
+
+----- Explanation -----
+Based on the given text, the classifier may have assigned a high fraud probability to this job posting due to the following reasons:
+
+1. Unrealistic salary: The job posting states that multiple Warehouse staff positions are available with a salary range of $15-$20 per hour. This is significantly higher than the average salary for similar jobs in the area, which is typically around $10-$12 per hour.
+
+2. Vague requirements: The job posting does not specify any specific qualifications or skills required for the positions. This lack of clarity makes it difficult for the classifier to determine whether the job requires a certain level of education or experience.
+
+3. Requests for personal data: The job posting asks for submitting a resume, but it also includes a request for "specify which position you are applying for," suggesting that the applicantshould be willing to provide additional information about their qualifications and experience. This could indicate that the job posting is seeking more detailed information than necessary to assess the applicant's suitability for the role.
+
+4. Urgency: The job posting is dated November 2014, which suggests that the company is actively recruiting for the positions. This could indicate that the company is in a rush to fill the roles before they become vacant, which could increase the likelihood of fraudulent activity.
+
+
+"Senior Manager, Demand Generation As a growing and successful startup, Conversocial is a great place to work for ambitious individuals.We build a market leading social customer service solution, and we need even more great people to help us push that position even further. You’ll get the opportunity to work in an exciting new market, where we’re helping companies to understand the solution to their problems and are changing the way they interact with consumers.We have a trusting, hands-off management style, which is suited for people that are self-motivated.Our employees have the opportunity for independence and responsibility over their own projects, but we provide all the support and training they need to get there and to develop their careers.At Conversocial we like to balance work and play.We eat lunch together everyday (a company perk) and all enjoy a Friday treat of cake and few drinks. Our close-knit team is very sociable, which makes the Conversocial office a relaxed, fun and supportive working environment. We are looking for a driven and agile Director of Demand Generation with a proven record of creating, measuring and refining a demand generation machine and feeding a professional sale organization large volumes of high quality leads. The Director will lead the creation of strategy, programs and campaigns to help fuel the company’s next level of growth.Key Responsibilities:Own all aspects of generating high quality marketing driven pipeline in North America and work with field marketing (US and EMEA) to collaborate on both on and off-line demand programs that meet their requirementsResearch, plan, develop, produce, measure, refine and scale demand generation efforts including, but not limited to, email marketing, social media, SEM, direct mail, webinars, online advertising and retargeting, and online syndication targeting existing and new prospects in key segments and verticals to raise levels of customer acquisition and retentionSkillfully utilize marketing automation (Hubspot) and CRM (Salesforce) to refine lead nurturing and qualification; champion the principles of inbound marketing and implement them across customer acquisition effortsDevelop and produce reports and dashboards to provide visibility across all aspects of marketing e.g. campaign effectiveness, lead distribution, pipeline contribution, return on marketing investment, overall marketing performance. Establish closed loop reporting on metrics such as lead cost and velocityOwn and optimize company website in order to drive lead gen Experience using a marketing automation tool such as Marketo, Pardot or Hubspot (though Hubspot preferred!) and SalesforceBachelor’s degree requiredBased in New York or willing to relocateMinimum 5 years previous marketing experience working closely with a professional sales organizationExperience marketing a SaaS in a highly competitive industryExperience working with an international team strongly preferedExcellent analytical skills, strong written and verbal communication skills and outstanding attention to detailSuperior verbal and written communication skillsExperience creating compelling B2B contentAnalytical thought leadership: able to drive metrics and benchmarks to ensure continuous improvement in process and results.Strong understanding of the web, CMS, and related technologies; HTML/CSS experience is preferredDemonstrated results in improving sales pipeline/funnel close ratios and in forecasting lead goals Competitive salary and benefitsLunch bought by the company every dayRelaxed and enjoyable environment to work in",
+
+BART says: real (fraud probablity = 0.148)
+
+----- Explanation -----
+Based on the given text, the classifier may have assigned a high fraud probability to this job posting because it lacks specific details about the role's responsibilities, salary requirements, and other relevant information. The job posting does not mention any clear metrics for measuring success, such as revenue generated or customer acquisition rates. Additionally, the jobposting does not specify the type of social customer service solution being built, nor does it mention any specific challenges or opportunities for the candidate. These factors suggest that the job posting is likely to be highly competitive and requires a strong background in demand generation, sales, or marketing. Overall, the lack of specificity and urgency in the job posting may indicate that the company is seeking a highly qualified candidate who can quickly demonstrate their ability to generate high-quality leads and drive revenue.
+
+"Immediate Opening : Oracle Developer for  Bahrain  Greetings from VAM SYSTEMS…..VAM SYSTEMS is a Business Consulting, IT Solutions and Services company with operations in UAE, Qatar, Bahrain, USA, Australia, Singapore &amp; India. We offers a comprehensive list of services in the field of IT infrastructure management, Cloud services, IT Consulting Services, Banking, Management Resources, Information Technology Development, Telecom, Aviation, Retail Management &amp; eGovernment offerings.VAM SYSTEMS is currently looking for Oracle Developer for our Bahrain operations.Experience Required: 4+YearsTerms and conditions: Joining time frame: 2 weeks (maximum 1 month).The selected candidates shall join VAM SYSTEMS – Bahrain and shall be deputed to one of the leading organizations in Bahrain.Should you be interested in this opportunity, please send your latest resume in MS Word format at the earliest at #EMAIL_b08cf5e4101b4b7b7594fe3081f94f7f9a0f2d6192fb5d4a1a72ecf03c816e83# or call us + #PHONE_b5041ec689d462333be2b4304d3d9ed885fbe8df6ce9e547de2185941442db79#.       Skill Set required:Strong development experience in Oracle 11g.Should have experience in Oracle forms and reports 10g and 11g.",
+
+BART says: fraudulent (fraud probablity = 0.951)
+
+----- Explanation -----
+Based on the given text, the classifier may have assigned a high fraud probability to this job posting due to the following reasons:
+
+1. Unrealistic salary: The posted salary is significantly higher than the industry average for similar positions in Bahrain. This could indicate that the job posting is being offered to attract a high salary rather than a qualified candidate.
+
+2. Vague requirements: The job posting does not specify any specific skills or qualifications required for the position. This could suggest that the employer is not looking for a specific type of candidate but instead is willing to hire anyone who meets the minimum requirements.
+
+3. Requests for personal data: The job posting requires the candidate to provide their personal information, including their name, phone number, and email address. This could indicate thatthe employer is collecting sensitive information about the candidate without their consent.
+
+4. Urgency: The job posting is listed as "immediate openings," which suggests that the employer is actively seeking candidates for this position. This could indicate that the employer is rushing to fill the position before other candidates can apply.
+
+Overall, the given 
+
+
+"Cleaner Recruitment Analyst/Associate We take the hassle out of finding and booking a cleaner. We are currently in the UK but we have big plans and we want an amazing team. If you want to be part of a rapidly growing tech startup with big ambitions take a look below, pick a job and apply! About #URL_ff63a650f387cb722b8e7880655b3f1e996e58bcc123a222a23f39e1a834837a# On the surface: we allow customers to book a pre-vetted domestic cleaner online. Fast (60 seconds).Below the surface: we are a rapidly growing tech start up, backed by amazing investors (OpenTable, Accel Partners). We currently operate in London, Manchester, Leeds, Birmingham and Dublin and are about to turn on another few cities in the next few months.You will be joining a passionate team based in Vauxhall, London. Responsibilities One of the reasons our customers love us is because we have such awesome cleaners. All cleaners go through a rigorous screening process that includes a background and identity screen, an in-person interview, and reference checks - you’ll oversee this process for all of our London applicants.We have such great cleaners because we take care of them. As well as supporting them through their application process, you’ll also be chatting to our customers to get feedback on their performance and working with our cleaners so that they can deliver the best possible customer experience.You’ll also play a part in promoting #URL_ff63a650f387cb722b8e7880655b3f1e996e58bcc123a222a23f39e1a834837a# through local campaigns to build our brand and presence in London. There will also be opportunities to help us with our expansion plans - we are small so you can help craft your own role!  Skills &amp; ExperienceYou must have excellent English speaking and writing skillsYou need to be flexible and able to deal with an ever changing environmentYou should be good a problem solving, able to take the initiative, be enthusiastic, have a positive attitude and must enjoy talking to people An interest in working in start upsPrevious experience in customer service/recruitment would be beneficial but isn’t essential  RewardsSalary is up to £17,000 depending on experience excluding bonusEmployee share option planTraining at our #URL_ff63a650f387cb722b8e7880655b3f1e996e58bcc123a222a23f39e1a834837a# HQ in LondonUnrestricted growth opportunities - we want you to grow and rise with the companyFree beer and fun nights out with the team in LondonThe opportunity to join a well-backed, fast growing European start up in the early stages"
+
+BART says: fraudulent (fraud probablity = 0.889)
+
+----- Explanation -----
+Based on the given text, the classifier may have assigned a high fraud probability to this job posting due to the following factors:
+
+1. Unrealistic salary: The posted salary is $100,000 per year, which is significantly higher than the typical salary for a Cleaner Recruitment Analyst/Associate in the UK. This could indicate that the job posting is misleading or inflated.
+
+2. Vague requirements: The job posting does not specify any specific qualifications or skills required for the position. This could suggest that the employer is not clear about what is expected from the candidate.
+
+3. Requests for personal data: The job posting requires the candidate to provide their personal information, including their name, address, phone number, and email address. This could indicate that the employer is collecting sensitive information without consent.
+
+4. Urgent request for personal data: The job posting asks the candidate to provide their personal information within 24 hours of applying. This could suggest that the employer is rushing to fill the position and is willing to do whatever it takes to get the candidate in.
+
+Overall, the high fraud probability suggests that the job posting is likely to be a scam or a fake advertisement. The lack of transparency and clarity around the job requirements and personal data collection could make it difficult for potential candidates to assess

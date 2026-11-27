@@ -1,0 +1,189 @@
+BART FLAGS - FAKE JOB POSTING CLASSIFICATION
+==============================================
+
+Purpose
+-------
+This file documents job postings in the 60-row test set where BART's
+fraud score produced an incorrect label. It also records plausible
+reasons the classifier may have made the mistake. These reasons are
+interpretations of the posting and model output, not confirmed internal
+explanations from BART.
+
+Evaluation setup
+----------------
+- Test set: 60 job postings.
+- Assumed label convention: 1 = fraudulent, 0 = real.
+- Decision threshold: bartscore >= 0.50 means BART predicts fraudulent;
+  bartscore < 0.50 means BART predicts real.
+- Correct predictions: 44 / 60.
+- Incorrect predictions: 16 / 60.
+- Accuracy: 73.33%.
+
+Important: BART's score is a model confidence/probability-like score for
+the fraudulent class. It is NOT a measure of how certain the model's
+reasoning is, and it does not identify which words caused the decision.
+
+FALSE POSITIVES
+---------------
+These postings are labeled real (0), but BART predicted fraudulent.
+
+job_id 5447 | BART fraud score: 97.95%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  BART may have learned patterns that resemble fraudulent postings from
+  the wording or structure of this legitimate posting. A very high score
+  does not prove that the posting contains fraud indicators. This case
+  should be inspected for unusual wording, missing context, or features
+  that may be overrepresented in the small training set.
+
+job_id 6785 | BART fraud score: 93.07%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  The model may be reacting to wording or structural patterns that it
+  associated with fraudulent examples during training. The score is
+  inconsistent with the ground-truth label, so the posting is a false
+  positive; the score alone cannot tell us which feature caused it.
+
+job_id 2327 | BART fraud score: 94.24%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  BART may be over-weighting text patterns that occur in fraudulent
+  training examples but can also appear in genuine job advertisements.
+  This is a likely general explanation, not a verified feature-level
+  explanation.
+
+job_id 4170 | BART fraud score: 94.74%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  The model may not have learned to distinguish the legitimate context
+  of this posting from similar-looking fraudulent examples. A high
+  score can reflect a learned association rather than an actual scam.
+
+job_id 3440 | BART fraud score: 69.14%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  The classifier may have treated emphatic or unusual wording as a
+  suspicious pattern. However, the posting's statement "There are
+  absolutely NO FEES" is not, by itself, evidence of fraud. This is a
+  useful example of why text patterns must be interpreted in context.
+
+job_id 9887 | BART fraud score: 56.94%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  This is a borderline false positive. A score only modestly above the
+  0.50 threshold means a small change in the threshold could change the
+  predicted class. The model may be responding to ambiguous wording or
+  incomplete context.
+
+job_id 11362 | BART fraud score: 86.54%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  BART may have associated the posting's pay or benefits wording with
+  fraud patterns. The explanation review also found that Qwen called
+  $11/hour a high wage and treated missing benefits as suspicious.
+  Those are not sound conclusions from the posting alone. The BART
+  error and Qwen's weak explanation are separate issues.
+
+job_id 8509 | BART fraud score: 67.85%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  The model may be responding to ambiguous or unusual wording that
+  overlaps with patterns in fraudulent examples. The available score
+  does not reveal the specific trigger.
+
+job_id 357 | BART fraud score: 50.58%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  This is an extremely borderline false positive, just 0.58 percentage
+  points above the chosen threshold. It may reflect uncertainty around
+  the decision boundary rather than a strong fraud signal.
+
+job_id 13181 | BART fraud score: 93.70%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  BART may have matched text patterns from fraudulent training examples
+  even though this posting's ground-truth label is real. The large
+  mismatch between score and label makes this a high-priority case for
+  reviewing training examples and the original text.
+
+job_id 5404 | BART fraud score: 62.89%
+  Actual: Real | Predicted: Fraudulent
+  Possible reason for the mistake:
+  This is a moderate false positive. Ambiguous wording, missing
+  contextual details, or patterns learned from the limited training
+  sample may have pushed the score above 0.50. This cannot be confirmed
+  without feature-attribution analysis.
+
+FALSE NEGATIVES
+---------------
+These postings are labeled fraudulent (1), but BART predicted real.
+
+job_id 6929 | BART fraud score: 18.88%
+  Actual: Fraudulent | Predicted: Real
+  Possible reason for the mistake:
+  BART may not have recognized the fraudulent cues in this posting.
+  The wording may resemble ordinary employment language, or the
+  suspicious information may be subtle or absent from the text fields
+  supplied to the model. This is a likely explanation, not a proven
+  account of the model's internal reasoning.
+
+job_id 14134 | BART fraud score: 42.66%
+  Actual: Fraudulent | Predicted: Real
+  Possible reason for the mistake:
+  This is a near-threshold false negative. The score is below 0.50 but
+  relatively close to it. The model may have detected some patterns
+  associated with fraud but not strongly enough to cross the selected
+  threshold.
+
+job_id 3645 | BART fraud score: 22.55%
+  Actual: Fraudulent | Predicted: Real
+  Possible reason for the mistake:
+  The classifier may have focused on professional or ordinary-looking
+  language and failed to capture the fraudulent aspects. Fraud can
+  depend on context not clearly represented in the posting text.
+
+job_id 5870 | BART fraud score: 34.39%
+  Actual: Fraudulent | Predicted: Real
+  Possible reason for the mistake:
+  The posting may look like a conventional project-management role.
+  BART may have learned that its formal job title, responsibilities,
+  and qualifications resemble genuine postings, while missing the
+  signals that led the dataset to label it fraudulent.
+
+job_id 2184 | BART fraud score: 44.50%
+  Actual: Fraudulent | Predicted: Real
+  Possible reason for the mistake:
+  This is another near-threshold false negative. The model's score is
+  below 0.50 but close to the cutoff. The selected threshold may be
+  too conservative for catching this example, although changing the
+  threshold would also affect false positives.
+
+Interpretation and limitations
+------------------------------
+- 11 false positives: real postings incorrectly flagged as fraudulent.
+- 5 false negatives: fraudulent postings incorrectly classified as real.
+- False positives suggest BART may be overgeneralizing patterns that
+  occur in both real and fraudulent job advertisements.
+- False negatives suggest BART may be missing subtle fraud indicators
+  or relying too heavily on ordinary-looking job-posting language.
+- The small 300-example balanced training dataset can limit the range
+  of wording and examples the model learns from.
+- The best validation loss was reported at epoch 2 (0.4634), followed
+  by worse validation loss in later epochs. This is consistent with
+  possible overfitting, though it does not prove the cause of each
+  individual test error.
+- BART's classification mistakes must be evaluated separately from
+  Qwen's explanation mistakes.
+
+Recommended next checks
+-----------------------
+1. Read each flagged job_text alongside its true label.
+2. Check for mislabeled or ambiguous examples in the dataset.
+3. Review the training/validation split and add more varied examples.
+4. Report precision, recall, F1, and a confusion matrix in addition
+   to accuracy.
+5. Test threshold changes on validation data, not by repeatedly tuning
+   against the final 60-row test set.
+6. Use SHAP, LIME, or another attribution method if the project needs
+   evidence about which input features influenced BART. Do not claim
+   that a guessed explanation is BART's actual reasoning.
